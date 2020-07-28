@@ -83,4 +83,4 @@ Menambahkan alamat tamu
 
 ![21](https://user-images.githubusercontent.com/62321231/88673853-efcf3b00-d09d-11ea-8aec-4732efc6cb6e.png)
 
-                                                  _Terima Kasih_
+                                                   Terima Kasih
