@@ -1,4 +1,4 @@
-Assalammu'alaikum Wr. Wb
+_Assalammu'alaikum Wr. Wb_
 
 Tahap pertama adalah membuat aplikasi angular. Melalui terminal, jalankan perintah berikut:
 ng new bukutamu
@@ -83,4 +83,4 @@ Menambahkan alamat tamu
 
 ![21](https://user-images.githubusercontent.com/62321231/88673853-efcf3b00-d09d-11ea-8aec-4732efc6cb6e.png)
 
-                                           _**Terima Kasih**_
+                                                  _Terima Kasih_
